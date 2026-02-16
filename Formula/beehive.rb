@@ -4,7 +4,7 @@ class Beehive < Formula
   desc "Manage multiple Claude Code agent sessions"
   homepage "https://github.com/sanjeev-/beehive"
   url "https://github.com/sanjeev-/beehive/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "PLACEHOLDER_SHA256_UPDATE_AFTER_RELEASE"
+  sha256 "1f42a0b28878876c07df0514ebb9f2ff0d3172091aa06fbf5790fbbcc21fdd6b"
   license "MIT"
 
   depends_on "python@3.12"
